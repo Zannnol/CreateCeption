@@ -1,0 +1,16 @@
+[platters]
+	#Capacity in bytes of a single Sparrow platter (fixed or cartridge).
+	#Default: 2097152 (2 MB)
+	# Default: 2097152
+	# Range: 1024 ~ 134217728
+	sparrow_platter_size = 2097152
+	#Capacity in bytes of a single Magpie platter (fixed or cartridge).
+	#Default: 4194304 (4 MB)
+	# Default: 4194304
+	# Range: 1024 ~ 134217728
+	magpie_platter_size = 4194304
+
+[compat]
+	#When true, computers cannot be placed inside CC:Tweaked floppy disk drives.
+	#Use the Recovery Disk item to regain shell access instead.
+	disable_computers_in_drives = true

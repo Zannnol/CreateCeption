@@ -1,0 +1,3 @@
+#Whether to turn off the default turtle fuel handler
+#(On = disable default fuel handler, Off = default fuel handler stays on)
+disableFurnaceFuels = true

@@ -1,0 +1,8 @@
+#Maximum cable link distance for Net Cable Connector blocks.
+# Default: 15
+# Range: 1 ~ 256
+connectorMaxCableLength = 15
+#Maximum cable link distance for Net Cable Hub blocks.
+# Default: 20
+# Range: 1 ~ 256
+hubMaxCableLength = 20

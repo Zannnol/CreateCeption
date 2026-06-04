@@ -1,0 +1,12 @@
+{
+  "_configVersion": 1,
+  "_configVersion_comment": "DO NOT MODIFY: This field is used by NeoEssentials for automatic config updates.",
+  "security": {
+    "enableInputValidation": true,
+    "maxCommandLength": 256,
+    "maxReasonLength": 500,
+    "allowUnsafeCommands": false,
+    "enablePathTraversalProtection": true,
+    "enableXSSProtection": true
+  }
+}

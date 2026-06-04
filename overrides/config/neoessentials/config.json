@@ -1,0 +1,19 @@
+{
+  "_configVersion": 13,
+  "_configVersion_comment": "DO NOT MODIFY: This field is used by NeoEssentials for automatic config updates.",
+  "_notice": "This server is using SPLIT CONFIGURATION FILES for easier management.",
+  "_notice_info": "Configuration has been split into smaller, focused files in the config/neoessentials/ directory.",
+  "_split_config_files": {
+    "main.json": "Core settings: modules, logging, permissions",
+    "commands.json": "Command settings and toggles",
+    "chat.json": "Chat formatting, channels, badges, anti-spam",
+    "teleportation.json": "Teleport settings, homes, warps, spawn",
+    "moderation.json": "Ban, kick, mute, freeze, jail settings",
+    "webdashboard.json": "Web dashboard configuration",
+    "items.json": "Item management and repair settings",
+    "afk.json": "AFK system configuration",
+    "security.json": "Security and validation settings",
+    "kits.json": "Kit definitions (separate file)"
+  },
+  "_restore_instructions": "To restore the monolithic config.json, delete the .split_configs marker file and restore from config.json.backup"
+}
